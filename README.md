@@ -1,4 +1,4 @@
-# Coffe-shop- #1119 cofee shop 
+# Coffee-shop- #1119 Coffee Shop🍵
 Live Website 
 [Click Here to Visit Website](https://coffee-shop-website-lnbp.bolt.host)
 
